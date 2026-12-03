@@ -185,8 +185,10 @@ Open **`http://localhost:8081/`** in your browser.
 <img width="1917" height="1033" alt="image" src="https://github.com/user-attachments/assets/6e16ea90-3179-464d-8997-4c47a00c935e" />
 
 ---
-
-## 10. Future Enhancements
+## 10.Deployment URL
+https://hostel-management-system-rest-api-production-20f0e18a.up.railway.app/
+---
+## 11. Future Enhancements
 - Role-based authentication (Admin / Warden / Student) with Spring Security.
 - Automated PDF fee receipt generation.
 - Hostel mess / meal plan billing integration.
